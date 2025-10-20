@@ -12,7 +12,7 @@ async function start() {
   app.useGlobalPipes(new ValidationPipe());
 
   await app.listen(PORT, () =>
-    console.log(`🚀 Server running at http://localhost:${PORT}/api`)
+    console.log(`Server started at http://localhost:${PORT}/api`)
   );
 }
 start();

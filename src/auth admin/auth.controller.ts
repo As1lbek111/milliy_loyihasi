@@ -5,7 +5,7 @@ import { CookieGetter } from '../common/decorators/cookie-getter.decorat';
 import { CreateAdminDto } from '../admin/dto/create-admin.dto';
 import { LoginAdminDto } from '../admin/dto/login.dto';
 
-@Controller("auth")
+@Controller("auth/admin")
 export class AuthController {
   constructor(private readonly authService: AuthService) {}
   @Post("registration")
