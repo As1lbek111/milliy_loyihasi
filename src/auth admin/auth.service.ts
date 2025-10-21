@@ -97,6 +97,10 @@ export class AuthService {
   async refreshToken(adminId: string, refresh_token: string, res:Response){
     const decodToken = await this.jwtservice.decode(refresh_token)
 
+    
+    if (!decodToken) {
+      throw new UnauthorizedException("Invalid token");
+    }
 
     if(adminId !== decodToken["id"]){
       throw new ForbiddenException("Ruxsat erilmagan id")
